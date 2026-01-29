@@ -1,0 +1,44 @@
+INFORME DE COMPLEJIDAD ALGORÍTMICA
+Nombre del grupo: NOMBRE_GRUPO
+Integrantes:
+APELLIDO, NOMBRE - 123456
+APELLIDO, NOMBRE - 123456
+APELLIDO, NOMBRE - 123456
+APELLIDO, NOMBRE - 123456
+APELLIDO, NOMBRE - 123456
+
+Resumen
+En el resumen deberán escribir una síntesis de la totalidad del informe, en no más de un párrafo, explicando objetivo principal, hipótesis, metodología utilizada para obtener los resultados, breve análisis de los resultados y conclusiones.
+
+Introducción
+En la introducción deberán escribir el objetivo principal del informe, junto con las hipótesis que consideren previo a las mediciones.
+También, deberán explicar brevemente los conceptos teóricos que consideren necesarios para entender la totalidad del informe. No es necesario que expliquen todos los conceptos teóricos de complejidad algorítmica, solamente los relevantes para este informe. Expliquen también en qué consiste teóricamente el algoritmo a analizar.
+
+Desarrollo
+En el desarrollo deberán explicar qué van a medir y por qué, cómo lo hicieron, etc. En esta sección pueden incluir código si lo consideran relevante, siempre y cuando sea breve y fácil de entender. Para incluir código, pueden insertar una imagen (tomada con un programa, no con una cámara apuntando al monitor) o directamente pegando el código en el documento. Si van a pegar código, asegurense de que esté formateado de alguna manera que permita leerlo fácilmente, por ejemplo:
+#include <iostream>
+
+
+int main() {
+   return 0;
+}
+
+Código 1: breve descripción del código
+Si van a insertar una imagen:
+
+Imagen 1: Logo de C++
+Todo lo que inserten al documento debe estar tabulado y con una descripción al pie.
+
+Resultados
+En resultados deberán incluir todos los resultados que hayan obtenido, incluyendo los gráficos de los resultados. Si consideran que los resultados son muchos para incluir en el documento, pueden agregarlos al anexo o mostrar una muestra reducida de los resultados, para entender lo que luego se está graficando. Los gráficos deben tener unidades (si tienen) y descripciones en los ejes:
+
+Gráfico 1: breve descripción del gráfico
+
+Análisis de los resultados
+En esta sección analizan los resultados, si lo que obtuvieron es lo que esperaban o no, si se ajusta a la teoría o no, etc. En el caso de que no se cumpla lo que esperan, intenten deducir por qué (siempre en base a la teoría dada).
+
+Conclusiones
+En esta sección escriben las conclusiones del informe, si se cumplieron las hipótesis planteadas antes de resolver el informe, etc.
+
+Anexo
+Pueden escribir acá las citas de las fuentes que hayan utilizado para el TP, junto con todo lo que consideren relevante mostrar (como, por ejemplo, fragmentos de código, etc.)
